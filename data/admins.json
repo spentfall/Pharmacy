@@ -1,0 +1,10 @@
+[
+    {
+        "id": "1",
+        "username": "admin",
+        "password": "password123",
+        "name": "Girma Moges",
+        "role": "admin",
+        "avatar": "https://ui-avatars.com/api/?name=Girma+Moges&background=2563eb&color=fff"
+    }
+]
